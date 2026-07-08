@@ -7,6 +7,7 @@ This repository contains a comprehensive fix for the STMicroelectronics STM0176 
 ## Problem
 
 The STM0176 TPM firmware incorrectly reports non-identical sizes for overlapping command and response buffers, which violates TCG CRB 2.0 Section 5.2.1 (Buffer Management). This causes the Linux kernel's `tpm_crb` driver to reject the device during initialization.
+I have absolutely no idea how but it seems to have just left a factory like this and they were like fuck it send it so um I guess here's a fix if you want to use your TPM like at all and no one else seems to be interested in fixing it I mean I checked the TPM apparently two of these have been made so whoever else owns this TPM buddy here you are
 
 ## Solution
 
